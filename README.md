@@ -33,7 +33,7 @@ As notas que começam com **"Exemplo -"** mostram como fica um projeto, uma deci
 
 1. **Baixe** o repositório (botão *Code → Download ZIP*) ou clone:
    ```bash
-   git clone https://github.com/SEU-USUARIO/cerebro-obsidian-claude.git
+   git clone https://github.com/yorramalessandro2-sys/cerebro-obsidian-claude.git
    ```
 2. **Mova a pasta `vault`** para onde quiser guardar (pode ser numa pasta sincronizada, como OneDrive ou Google Drive) e renomeie se quiser.
 3. **Abra no Obsidian:** *Abrir pasta como cofre* → escolha a pasta `vault`. Os templates já apontam para `99 Templates`.
